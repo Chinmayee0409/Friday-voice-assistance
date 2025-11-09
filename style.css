@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 650px;
+}
+
+.circle {
+  background-color: #00fff0;
+  color: #000;
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  border-radius: 50%;
+  font-size: 35px;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 25px #00fff0;
+}
+
+#chat-box {
+  margin-top: 25px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  height: 250px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.user { color: #00fff0; }
+.friday { color: #ffd700; }
+
+#clear-history {
+  margin-top: 10px;
+  background-color: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
